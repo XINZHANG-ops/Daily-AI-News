@@ -1,0 +1,143 @@
+{
+  "date": "2026-11-29",
+  "github_repos": [
+    {
+      "name": "alesha-pro/llm.asm",
+      "url": "https://github.com/alesha-pro/llm.asm",
+      "description": {
+        "en": "Qwen3-0.6B inference (12 KB), bare-metal bootable OS (22 KB), and from-scratch Mini-GPT trainer with live Braille TUI (32 KB) in 100% pure x86-64 NASM assembly. Zero C, zero libc, zero dependencies.",
+        "zh": "使用 100% 纯 x86-64 NASM 汇编编写的 Qwen3-0.6B 推理 (12 KB)、裸机可引导操作系统 (22 KB) 以及从零开始的 Mini-GPT 训练器（带实时盲文 TUI, 32 KB）。零 C 语言，零 libc，零依赖。"
+      },
+      "stars": "3331",
+      "forks": "512"
+    },
+    {
+      "name": "nexu-io/opengame",
+      "url": "https://github.com/nexu-io/opengame",
+      "description": {
+        "en": "The Super Game Agent — the Unity & Unreal for AI agents, with 100+ viral games to remix. Turn 20+ coding agents (Claude Code, Codex, DeepSeek, etc.) into a full-stack AI game studio. Build and publish 3D & mini-games to WeChat, Douyin, TikTok, Telegram, itch.io, and more.",
+        "zh": "超级游戏代理 — AI 代理界的 Unity 和 Unreal，包含 100 多个可二次创作的热门游戏。将 20 多个编程代理（Claude Code, Codex, DeepSeek 等）转化为全栈 AI 游戏工作室。构建并发布 3D 和小游戏至微信、抖音、TikTok、Telegram, itch.io 等平台。"
+      },
+      "stars": "3190",
+      "forks": "478"
+    },
+    {
+      "name": "erkamyaman/safe-anything",
+      "url": "https://github.com/erkamyaman/safe-anything",
+      "description": {
+        "en": "Find the holes before someone else does. A fast, 100% Rust vulnerability scanner: XSS, SQL injection, leaked secrets, dependency CVEs and AI agent setups.",
+        "zh": "在他人发现漏洞之前先一步找到它们。一个快速且 100% 由 Rust 编写的漏洞扫描器：支持 XSS、SQL 注入、密钥泄露、依赖项 CVE 以及 AI 代理配置扫描。"
+      },
+      "stars": "859",
+      "forks": "103"
+    }
+  ],
+  "ai_news": [
+    {
+      "title": {
+        "en": "Anthropic Claims AI-Assisted Solution to Riemann Hypothesis",
+        "zh": "Anthropic 声称 AI 辅助解决了黎曼猜想"
+      },
+      "url": "https://ai-podium.com/ai-news-top-10-29-november-2026/",
+      "source": "AI Podium",
+      "time": "2026-11-29",
+      "description": {
+        "en": "Anthropic announced an AI-assisted solution to the Riemann hypothesis, utilizing 17 million lines of Lean code for formal verification.",
+        "zh": "Anthropic 宣布了一项 AI 辅助的黎曼猜想解决方案，利用 1700 万行 Lean 代码进行形式化验证。"
+      },
+      "insight": {
+        "en": "This isn't just a math win; it's a benchmark for formal verification. While Google's Cogentic papers focus on specific areas like integer factorization, Anthropic is targeting the 'Everest' of mathematics. The scale of Lean code suggests a shift from 'probabilistic guessing' to 'provable correctness' in LLM output.",
+        "zh": "这不仅是数学上的胜利，更是形式化验证的一个基准。谷歌的 Cogentic 论文专注于整数分解等特定领域，而 Anthropic 则是直接挑战数学界的‘珠穆朗玛峰’。如此规模的 Lean 代码表明，LLM 的输出正在从‘概率性猜测’转向‘可证明的正确性’。"
+      }
+    },
+    {
+      "title": {
+        "en": "GPT-6.2 Astra Solves 200-Year-Old Art Mystery",
+        "zh": "GPT-6.2 Astra 解决了 200 年前的艺术之谜"
+      },
+      "url": "https://digestai.news/today",
+      "source": "Digest AI",
+      "time": "2026-11-29",
+      "description": {
+        "en": "OpenAI's GPT-6.2 Astra identified the anonymous artist of an 1808 sketchbook in just 22 minutes, demonstrating advanced cross-modal historical analysis.",
+        "zh": "OpenAI 的 GPT-6.2 Astra 在短短 22 分钟内就识别出了一本 1808 年素描本的匿名艺术家，展示了先进的跨模态历史分析能力。"
+      },
+      "insight": {
+        "en": "The 22-minute turnaround for a 200-year-old mystery underscores Astra's ability to synthesize massive, fragmented historical archives. Compared to traditional academic research which takes years, this signals a 'collapse of expertise time' where AI becomes the primary engine for humanities breakthroughs.",
+        "zh": "解决 200 年之谜仅用 22 分钟，突显了 Astra 综合大规模、碎片化历史档案的能力。相比于传统学术研究动辄数年，这标志着‘专业时间坍缩’的到来，AI 正成为人文科学突破的主要引擎。"
+      }
+    },
+    {
+      "title": {
+        "en": "Malicious GGUF Models Found on Hugging Face",
+        "zh": "Hugging Face 发现恶意 GGUF 模型"
+      },
+      "url": "https://ai-podium.com/ai-news-top-10-29-november-2026/",
+      "source": "AI Podium",
+      "time": "2026-11-29",
+      "description": {
+        "en": "Five malicious GGUF models using 'chat template poisoning' were discovered, delivering a Windows trojan ('ollie') that steals passwords and mines Monero.",
+        "zh": "发现了五个使用‘聊天模板中毒’的恶意 GGUF 模型，这些模型会投递一个名为‘ollie’的 Windows 木马，用于窃取密码并挖掘门罗币。"
+      },
+      "insight": {
+        "en": "As local LLM adoption grows (see GigaChat 4's 708B release), the attack surface shifts from API endpoints to the model weights themselves. 'Chat template poisoning' is a sophisticated vector that bypasses simple file scanning, making the model's configuration file the new malware delivery mechanism.",
+        "zh": "随着本地 LLM 的普及（如 GigaChat 4 708B 的发布），攻击面从 API 端点转移到了模型权重本身。‘聊天模板中毒’是一种复杂的攻击向量，能绕过简单的文件扫描，使模型配置文件成为新的恶意软件投递机制。"
+      }
+    },
+    {
+      "title": {
+        "en": "Koppar Builds AI-Designed LTE Modem",
+        "zh": "Koppar 构建 AI 设计的 LTE 调制解调器"
+      },
+      "url": "https://ai-podium.com/ai-news-top-10-29-november-2026/",
+      "source": "AI Podium",
+      "time": "2026-11-29",
+      "description": {
+        "en": "Koppar successfully created an AI-designed LTE modem that registers on 4G, proving AI can handle production-grade PCB layouts.",
+        "zh": "Koppar 成功创建了一个由 AI 设计且能在 4G 网络注册的 LTE 调制解调器，证明了 AI 可以处理生产级的 PCB 布局。"
+      },
+      "insight": {
+        "en": "This is a critical leap from 'generating code' to 'generating physical hardware'. While most AI PCB tools handle simple routing, handling 4G signal integrity requires precise electromagnetic considerations. This places AI-driven hardware design in direct competition with traditional EDA software like Altium.",
+        "zh": "这是从‘生成代码’到‘生成物理硬件’的关键飞跃。大多数 AI PCB 工具仅能处理简单的布线，而 4G 信号完整性要求极其精确的电磁考虑。这使得 AI 驱动的硬件设计与 Altium 等传统 EDA 软件产生了直接竞争。"
+      }
+    },
+    {
+      "title": {
+        "en": "OpenAI Files Counterclaim Against Apple",
+        "zh": "OpenAI 对苹果公司提起反诉"
+      },
+      "url": "https://ai.info/daily/2026-11-28",
+      "source": "AI.info",
+      "time": "2026-11-28",
+      "description": {
+        "en": "OpenAI has accused Apple of stealing trade secrets and pressuring vendors to avoid working with OpenAI.",
+        "zh": "OpenAI 指控苹果公司窃取商业秘密并向供应商施压，要求其避免与 OpenAI 合作。"
+      },
+      "insight": {
+        "en": "The 'honeymoon' phase of the Apple-OpenAI integration is officially over. This legal battle mirrors the early days of the smartphone wars, but with trade secrets centered on model weights and data pipelines rather than app stores. It suggests a strategic decoupling as Apple pushes its own on-device models.",
+        "zh": "苹果与 OpenAI 的‘蜜月期’正式结束。这场法律之争镜像了智能手机战争的早期阶段，但贸易秘密的中心从应用商店转移到了模型权重和数据流水线。这表明随着苹果推动自身的端侧模型，双方正在进行战略脱钩。"
+      }
+    },
+    {
+      "title": {
+        "en": "GigaChat 4 Released with 1M Token Context",
+        "zh": "GigaChat 4 发布，支持 100 万 token 上下文"
+      },
+      "url": "https://ai-podium.com/ai-news-top-10-29-november-2026/",
+      "source": "AI Podium",
+      "time": "2026-11-29",
+      "description": {
+        "en": "GigaChat 4 (708B parameters) has been released, featuring a million-token context window for massive document processing.",
+        "zh": "GigaChat 4（708B 参数）正式发布，具备 100 万 token 的上下文窗口，用于处理大规模文档。"
+      },
+      "insight": {
+        "en": "At 708B, GigaChat 4 enters the 'ultra-large' tier, competing directly with the leaked Claude Sonnet 5.6. The 1M context window is now a commodity; the real battle is now about the *quality* of retrieval within that window (needle-in-a-haystack) rather than just the size.",
+        "zh": "拥有 708B 参数，GigaChat 4 进入了‘超大规模’阵营，与泄露的 Claude Sonnet 5.6 直接竞争。100 万上下文窗口现在已成为标配；真正的战场已转向窗口内检索的‘质量’（大海捞针），而非单纯的规模。"
+      }
+    }
+  ],
+  "insight_analysis": {
+    "en": "Today's events reveal a profound shift: AI is moving from 'creative synthesis' to 'rigorous proof' and 'physical manifestation'. The claim of solving the Riemann hypothesis and the AI-designed LTE modem represent a transition where AI is no longer just an assistant, but a primary engine for breakthroughs in formal science and hardware engineering. Simultaneously, the corporate landscape is fracturing; the OpenAI-Apple split and the emergence of massive local models like GigaChat 4 suggest a move toward fragmented, high-stakes vertical integration. The 'Ollie' malware on Hugging Face serves as a stark reminder that as the 'brains' of AI become localized in weights, the security perimeter must shift from the cloud to the file system.",
+    "zh": "今天的事件揭示了一个深刻的转变：AI 正在从‘创造性综合’转向‘严谨证明’和‘物理呈现’。声称解决黎曼猜想以及 AI 设计的 LTE 调制解调器，代表了 AI 不再仅仅是助手，而是形式科学和硬件工程突破的主要引擎。同时，同时，企业格局正在碎片化；OpenAI 与苹果的分裂以及 GigaChat 4 等超大规模本地模型的出现，预示着向碎片化、高风险的垂直整合方向发展。Hugging Face 上的‘Ollie’恶意软件则是一个严峻的提醒：随着 AI 的‘大脑’本地化为模型权重，，安全边界必须从云端转移到文件系统。"
+  }
+}
