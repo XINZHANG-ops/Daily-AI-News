@@ -1,0 +1,143 @@
+{
+  "date": "2026-11-30",
+  "github_repos": [
+    {
+      "name": "Moh4696/inkworks-skill",
+      "url": "https://github.com/Moh4696/inkworks-skill",
+      "description": {
+        "en": "Inkworks: an agent skill for interactive 3D how-it-works pages drawn like an engineering sheet.",
+        "zh": "Inkworks：一个代理技能，用于创建像工程图纸一样绘制的交互式 3D 原理展示页面。"
+      },
+      "stars": "672",
+      "forks": "76"
+    },
+    {
+      "name": "agentnativeinc/v2",
+      "url": "https://github.com/agentnativeinc/v2",
+      "description": {
+        "en": "Version control for video projects made with coding agents",
+        "zh": "由编程代理创建的视频项目版本控制系统"
+      },
+      "stars": "547",
+      "forks": "45"
+    },
+    {
+      "name": "mocasus/unprompted",
+      "url": "https://github.com/mocasus/unprompted",
+      "description": {
+        "en": "Universal anti-slop web design skill, rules, reference tokens, and automated UI linter for AI coding agents",
+        "zh": "通用的反 AI 废话（anti-slop）网页设计技能、规则、参考 Token 以及为 AI 编程代理提供的自动化 UI 检查器"
+      },
+      "stars": "460",
+      "forks": "2"
+    }
+  ],
+  "ai_news": [
+    {
+      "title": {
+        "en": "Theoretical Cryptography Breakthrough Rumors Spark Crisis Review Group",
+        "zh": "理论密码学突破传闻引发危机审查小组成立"
+      },
+      "url": "https://www.dailyaithread.com/en/archive/2026-11-30",
+      "source": "Daily AI Thread",
+      "time": "2026-11-30",
+      "description": {
+        "en": "Reports suggest AI labs may have achieved a breakthrough in theoretical cryptanalysis, leading to the formation of a 21-member Cryptography Incident Review Group to advise on responsible reporting.",
+        "zh": "报告显示 AI 实验室可能在理论密码分析方面取得了突破，导致一个由 21 名专家组成的密码学事件审查小组成立，旨在就如何负责任地报告该突破提供建议。"
+      },
+      "insight": {
+        "en": "This is a potential 'black swan' event. If AI can fundamentally break current encryption, the security of the global financial system and government communications is at risk. The formation of a specialized 'incident' group suggests this isn't just a theoretical paper, but a realized capability being managed as a national security risk.",
+        "zh": "这是一个潜在的“黑天鹅”事件。如果 AI 能从根本上破解当前的加密算法，全球金融系统和政府通信的安全将面临风险。成立专门的“事件”审查小组表明，这不仅仅是一篇理论论文，而是一种已被实现的、且被视为国家安全风险的能力。"
+      }
+    },
+    {
+      "title": {
+        "en": "China Mobile Releases Xing4.1 Preview: First Frontier Model Without Western GPUs",
+        "zh": "中国移动发布 Xing4.1 Preview：首个无需西方 GPU 的前沿模型"
+      },
+      "url": "https://ai.info/daily/2026-11-30",
+      "source": "AI.info",
+      "time": "2026-11-30",
+      "description": {
+        "en": "Xing4.1 Preview is a 285B open-weight model trained entirely on Huawei Ascend 910C chips and the MindSpore framework.",
+        "zh": "Xing4.1 Preview 是一个拥有 2850 亿参数的开源权重模型，完全基于华为昇腾 910C 芯片和 MindSpore 框架训练。"
+      },
+      "insight": {
+        "en": "A critical milestone in China's 'de-Americanization' of the AI stack. While previous models relied on smuggled H100s or older A100s, a 285B parameter model running on native Ascend hardware proves that the Huawei ecosystem has reached a threshold of viability for frontier-scale training, reducing the leverage of US export controls.",
+        "zh": "这是中国 AI 技术栈“去美国化”的一个关键里程碑。之前的模型依赖于走私的 H100 或较旧的 A100，而一个在原生昇腾硬件上运行的 2850 亿参数模型证明，华为生态系统已经达到了前沿规模训练的可行性阈值，削弱了美国出口管制的影响力。"
+      }
+    },
+    {
+      "title": {
+        "en": "Nvidia CEO Jensen Huang to Testify Before Congress Over China Ties",
+        "zh": "英伟达 CEO 黄仁勋将就中国关系在国会作证"
+      },
+      "url": "https://ai-podium.com/ai-news-top-10-30-november-2026/",
+      "source": "AI Podium",
+      "time": "2026-11-30",
+      "description": {
+        "en": "Jensen Huang will face closed-door sessions and a public Senate hearing regarding suspected ties to a Chinese spy and the smuggling of chips into China.",
+        "zh": "黄仁勋将参加闭门会议和公开的参议院听证会，就涉嫌与中国间谍有联系以及向中国走私芯片的问题接受询问。"
+      },
+      "insight": {
+        "en": "The timing is precise: coinciding with the release of models like Xing4.1. The US government is moving from 'controlling the hardware' to 'investigating the conduit.' This puts Nvidia in a precarious position where they must balance their largest growth market with increasingly aggressive national security scrutiny.",
+        "zh": "时间点非常精准：恰好与 Xing4.1 等模型的发布重合。美国政府正从“控制硬件”转向“调查渠道”。这使英伟达处于一个尴尬的境地，必须在最大增长市场与日益激进的国家安全审查之间取得平衡。"
+      }
+    },
+    {
+      "title": {
+        "en": "OpenAI Countersues Apple in Trade Secret Dispute",
+        "zh": "OpenAI 在商业秘密纠纷中反诉苹果"
+      },
+      "url": "https://aienews.org/digest/2026-11-30/",
+      "source": "AI News Hub",
+      "time": "2026-11-30",
+      "description": {
+        "en": "OpenAI accuses Apple of pressuring vendors to avoid working with OpenAI and stealing trade secrets.",
+        "zh": "OpenAI 指控苹果向供应商施压使其避免与 OpenAI 合作，并窃取其商业秘密。"
+      },
+      "insight": {
+        "en": "The 'honeymoon' phase of the Apple-OpenAI integration is officially over. This reflects a broader trend where big tech partners (like Microsoft and OpenAI) are shifting from cooperative integration to aggressive competitive boundary-setting as the 'AI OS' layer becomes the ultimate prize.",
+        "zh": "苹果与 OpenAI 的“蜜月期”正式结束。这反映了一个更广泛的趋势：大科技合作伙伴（如微软和 OpenAI）正从协作集成转向激进的竞争边界设定，因为“AI 操作系统”层已成为最终的奖赏。"
+      }
+    },
+    {
+      "title": {
+        "en": "Amazon Launches AI-Powered Office Suite to Challenge Microsoft",
+        "zh": "亚马逊推出 AI 办公套件挑战微软"
+      },
+      "url": "https://ai.info/daily/2026-11-30",
+      "source": "AI.info",
+      "time": "2026-11-30",
+      "description": {
+        "en": "Amazon unveiled new AI word processing and spreadsheet apps designed to compete directly with Microsoft Office.",
+        "zh": "亚马逊推出了全新的 AI 文字处理和电子表格应用，旨在与微软 Office 直接竞争。"
+      },
+      "insight": {
+        "en": "Amazon is leveraging its AWS enterprise footprint to bypass the traditional desktop entry barrier. By integrating these tools into the cloud workflow, they are betting that enterprises will switch for the sake of tighter AI data integration rather than just a better UI.",
+        "zh": "亚马逊正在利用其 AWS 企业级足迹来绕过传统的桌面入口壁垒。通过将这些工具集成到云端工作流中，他们押注企业将为了更紧密的 AI 数据集成而切换，而不仅仅是因为更好的 UI。"
+      }
+    },
+    {
+      "title": {
+        "en": "Ant Group Open-Sources LingSante-3.1-flash Medical MoE",
+        "zh": "蚂蚁集团开源 LingSante-3.1-flash 医疗 MoE 模型"
+      },
+      "url": "https://ai-podium.com/ai-news-top-10-30-november-2026/",
+      "source": "AI Podium",
+      "time": "2026-11-30",
+      "description": {
+        "en": "A specialized medical mixture-of-experts model with 560 billion parameters.",
+        "zh": "一个拥有 5600 亿参数的专业医疗混合专家（MoE）模型。"
+      },
+      "insight": {
+        "en": "The move towards massive, domain-specific MoEs (560B) suggests that general-purpose models are hitting a 'precision ceiling' in high-stakes fields like medicine. The 'Flash' designation implies a focus on inference efficiency, making high-end medical AI viable for real-time clinical support.",
+        "zh": "转向大规模领域专用 MoE（5600 亿）表明，通用模型在医疗等高风险领域正触及“精度天花板”。“Flash”标签暗示其关注推理效率，使高端医疗 AI 能够用于实时临床支持。"
+      }
+    }
+  ],
+  "insight_analysis": {
+    "en": "November 30, 2026, marks a pivotal shift in the AI geopolitical landscape. The simultaneous emergence of China's Xing4.1—built on a fully sovereign hardware/software stack—and the US government's aggressive investigation into Nvidia's China conduits signals the end of the 'globalized AI' era. We are moving into a fragmented regime of 'AI Sovereignty.' Parallel to this, the 'breakthrough' in theoretical cryptanalysis represents a systemic risk that could invalidate the very foundations of digital trust. The corporate world is also fracturing, as seen in the OpenAI-Apple fallout, proving that the AI integration phase is transitioning into a winner-take-all war for the primary user interface.",
+    "zh": "2026年11月30日标志着 AI 地缘政治格局的重大转变。中国在完全主权的硬件/软件栈上推出 Xing4.1，与此同时美国政府对英伟达中国渠道展开激进调查，这标志着“全球化 AI”时代的终结。我们正在进入一个“AI 主权”的碎片化体制。与此同时，理论密码分析的“突破”代表了一种系统性风险，可能会使数字信任的基石失效。企业界也在分崩离析，如 OpenAI 与苹果的决裂所示，这证明 AI 集成阶段正转向一场争夺首要用户界面的赢家通吃之战。"
+  }
+}
