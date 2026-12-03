@@ -1,0 +1,466 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>AI News Digest - December 03, 2026</title>
+    <style>
+        * {
+            margin: 0;
+            padding: 0;
+            box-sizing: border-box;
+        }
+        
+        body {
+            font-family: -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, Oxygen, Ubuntu, Cantarell, sans-serif;
+            background: linear-gradient(135deg, #0f0c29 0%, #302b63 50%, #24243e 100%);
+            min-height: 100vh;
+            color: #e0e0e0;
+            line-height: 1.6;
+        }
+        
+        .container {
+            max-width: 1200px;
+            margin: 0 auto;
+            padding: 40px 20px;
+        }
+        
+        header {
+            text-align: center;
+            margin-bottom: 30px;
+            padding: 40px 0 20px 0;
+            border-bottom: 1px solid rgba(255, 255, 255, 0.1);
+            position: relative;
+        }
+        
+        h1 {
+            font-size: 3rem;
+            font-weight: 700;
+            background: linear-gradient(90deg, #00d4ff, #7b2cbf);
+            -webkit-background-clip: text;
+            -webkit-text-fill-color: transparent;
+            background-clip: text;
+            margin-bottom: 15px;
+            letter-spacing: -1px;
+        }
+        
+        .date-badge {
+            display: inline-block;
+            background: rgba(255, 255, 255, 0.1);
+            backdrop-filter: blur(10px);
+            padding: 10px 25px;
+            border-radius: 30px;
+            font-size: 1rem;
+            color: #00d4ff;
+            border: 1px solid rgba(0, 212, 255, 0.3);
+        }
+        
+        /* Language Switcher */
+        .lang-switcher {
+            position: absolute;
+            top: 20px;
+            right: 20px;
+            display: flex;
+            gap: 8px;
+            background: rgba(255, 255, 255, 0.05);
+            padding: 6px;
+            border-radius: 24px;
+            border: 1px solid rgba(255, 255, 255, 0.1);
+        }
+        
+        .lang-btn {
+            padding: 8px 16px;
+            border: none;
+            background: transparent;
+            color: #888;
+            font-size: 0.9rem;
+            cursor: pointer;
+            border-radius: 18px;
+            transition: all 0.3s ease;
+            font-weight: 500;
+        }
+        
+        .lang-btn:hover {
+            color: #fff;
+            background: rgba(255, 255, 255, 0.1);
+        }
+        
+        .lang-btn.active {
+            background: linear-gradient(135deg, #00d4ff, #7b2cbf);
+            color: #fff;
+            box-shadow: 0 4px 15px rgba(0, 212, 255, 0.3);
+        }
+        
+        .section {
+            margin-bottom: 60px;
+        }
+        
+        .section-title {
+            font-size: 1.8rem;
+            margin-bottom: 30px;
+            display: flex;
+            align-items: center;
+            gap: 12px;
+            color: #fff;
+        }
+        
+        .section-title span {
+            font-size: 2rem;
+        }
+        
+        .cards-grid {
+            display: grid;
+            grid-template-columns: repeat(auto-fit, minmax(350px, 1fr));
+            gap: 25px;
+        }
+        
+        .card {
+            background: rgba(255, 255, 255, 0.05);
+            backdrop-filter: blur(10px);
+            border-radius: 16px;
+            padding: 25px;
+            border: 1px solid rgba(255, 255, 255, 0.1);
+            transition: all 0.3s ease;
+            position: relative;
+            overflow: hidden;
+        }
+        
+        .card::before {
+            content: '';
+            position: absolute;
+            top: 0;
+            left: 0;
+            right: 0;
+            height: 3px;
+            background: linear-gradient(90deg, #00d4ff, #7b2cbf);
+            opacity: 0;
+            transition: opacity 0.3s ease;
+        }
+        
+        .card:hover {
+            transform: translateY(-5px);
+            box-shadow: 0 20px 40px rgba(0, 0, 0, 0.3);
+            border-color: rgba(0, 212, 255, 0.3);
+        }
+        
+        .card:hover::before {
+            opacity: 1;
+        }
+        
+        .card-header {
+            display: flex;
+            justify-content: space-between;
+            align-items: flex-start;
+            margin-bottom: 15px;
+        }
+        
+        .card-title {
+            font-size: 1.3rem;
+            font-weight: 600;
+            color: #fff;
+            text-decoration: none;
+            display: block;
+            margin-bottom: 5px;
+            transition: color 0.2s ease;
+        }
+        
+        .card-title:hover {
+            color: #00d4ff;
+        }
+        
+        .card-meta {
+            display: flex;
+            gap: 15px;
+            font-size: 0.85rem;
+            color: #888;
+        }
+        
+        .meta-item {
+            display: flex;
+            align-items: center;
+            gap: 5px;
+        }
+        
+        .meta-item span {
+            color: #ffd700;
+        }
+        
+        .card-description {
+            color: #b0b0b0;
+            font-size: 0.95rem;
+            line-height: 1.6;
+        }
+        
+        .news-card .card-title {
+            font-size: 1.15rem;
+            margin-top: 10px;
+        }
+        
+        .news-source {
+            display: inline-block;
+            background: rgba(0, 212, 255, 0.15);
+            color: #00d4ff;
+            padding: 4px 12px;
+            border-radius: 20px;
+            font-size: 0.75rem;
+            font-weight: 500;
+        }
+        
+        .news-time {
+            color: #888;
+            font-size: 0.8rem;
+            margin-top: 8px;
+            margin-bottom: 5px;
+        }
+        
+        /* Insight Section */
+        .insight-card {
+            background: linear-gradient(135deg, rgba(233, 69, 96, 0.15) 0%, rgba(123, 44, 191, 0.15) 100%);
+            border: 1px solid rgba(233, 69, 96, 0.3);
+            border-radius: 16px;
+            padding: 30px;
+            position: relative;
+            overflow: hidden;
+            grid-column: 1 / -1;
+        }
+        
+        .insight-card::before {
+            content: '';
+            position: absolute;
+            top: 0;
+            left: 0;
+            right: 0;
+            height: 4px;
+            background: linear-gradient(90deg, #e94560 0%, #7b2cbf 100%);
+        }
+        
+        .insight-content {
+            font-size: 1.15rem;
+            line-height: 1.9;
+            color: #f0f0f0;
+            font-style: italic;
+            position: relative;
+            padding-left: 25px;
+            border-left: 3px solid #e94560;
+        }
+        
+        .insight-content::before {
+            content: '"';
+            position: absolute;
+            left: -8px;
+            top: -15px;
+            font-size: 4rem;
+            color: #e94560;
+            opacity: 0.4;
+            font-family: Georgia, serif;
+            line-height: 1;
+        }
+        
+        footer {
+            text-align: center;
+            padding: 40px 0;
+            border-top: 1px solid rgba(255, 255, 255, 0.1);
+            color: #666;
+            font-size: 0.9rem;
+        }
+        
+        footer a {
+            color: #00d4ff;
+            text-decoration: none;
+        }
+        
+        @media (max-width: 768px) {
+            h1 {
+                font-size: 2rem;
+            }
+            
+            .lang-switcher {
+                position: relative;
+                top: auto;
+                right: auto;
+                margin: 20px auto;
+                justify-content: center;
+            }
+            
+            .cards-grid {
+                grid-template-columns: 1fr;
+            }
+            
+            .section-title {
+                font-size: 1.4rem;
+            }
+        }
+    </style>
+</head>
+<body>
+    <div class="container">
+        <header>
+            <div class="lang-switcher">
+                <button class="lang-btn active" data-lang="en" onclick="switchLang('en')">English</button>
+                <button class="lang-btn" data-lang="zh" onclick="switchLang('zh')">中文</button>
+            </div>
+            <h1>🤖 Daily AI News Digest</h1>
+            <div class="date-badge">📅 December 03, 2026</div>
+        </header>
+
+        <section class="section">
+            <h2 class="section-title" data-lang="en">🐙 Trending GitHub Repositories</h2>
+            <h2 class="section-title" data-lang="zh" style="display: none;">🐙 热门 GitHub 仓库</h2>
+            <div class="cards-grid">
+                <div class="card">
+                    <div class="card-header">
+                        <div>
+                            <a href="https://github.com/wrong-nebula/forma" class="card-title" target="_blank">wrong-nebula/forma</a>
+                            <div class="card-meta">
+                                <div class="meta-item"><span>⭐</span> 2615 stars</div>
+                                <div class="meta-item"><span>🍴</span> 216 forks</div>
+                            </div>
+                        </div>
+                    </div>
+                    <p class="card-description" data-lang="en">A 1.2 MB pure-Rust rewrite of headless Blender built for AI agents — 3D B-rep modeling engine, CLI, and MCP server</p>
+                    <p class="card-description" data-lang="zh" style="display: none;">一个仅 1.2 MB 的纯 Rust 重写的无头 Blender，专为 AI 智能体构建 —— 包含 3D B-rep 建模引擎、CLI 和 MCP 服务器</p>
+                </div>
+                <div class="card">
+                    <div class="card-header">
+                        <div>
+                            <a href="https://github.com/lumtekvn/lumreels" class="card-title" target="_blank">lumtekvn/lumreels</a>
+                            <div class="card-meta">
+                                <div class="meta-item"><span>⭐</span> 432 stars</div>
+                                <div class="meta-item"><span>🍴</span> 169 forks</div>
+                            </div>
+                        </div>
+                    </div>
+                    <p class="card-description" data-lang="en">Text to vertical video in 100+ styles: AI codes each scene (HTML/SVG/WebGL), renders a 9:16 MP4 with music and English/Vietnamese voice. MCP, CLI and REST for AI agents.</p>
+                    <p class="card-description" data-lang="zh" style="display: none;">文本转 100+ 风格的短视频：AI 为每个场景编写代码 (HTML/SVG/WebGL)，渲染为带有音乐和英/越语配音的 9:16 MP4。支持 MCP、CLI 和 REST API 供 AI 智能体使用。</p>
+                </div>
+                <div class="card">
+                    <div class="card-header">
+                        <div>
+                            <a href="https://github.com/Monesgoda/AgntX-Hunter" class="card-title" target="_blank">Monesgoda/AgntX-Hunter</a>
+                            <div class="card-meta">
+                                <div class="meta-item"><span>⭐</span> 239 stars</div>
+                                <div class="meta-item"><span>🍴</span> 50 forks</div>
+                            </div>
+                        </div>
+                    </div>
+                    <p class="card-description" data-lang="en">penetration-testing / Bug Hunting / Red team agent framework for OpenCode — 17 scope-gated agents, evidence-first validation, mandatory human review.</p>
+                    <p class="card-description" data-lang="zh" style="display: none;">面向 OpenCode 的渗透测试/漏洞猎手/红队智能体框架 —— 包含 17 个范围受控的智能体，采用证据优先验证和强制人工审核机制。</p>
+                </div>
+            </div>
+        </section>
+
+        <section class="section">
+            <h2 class="section-title" data-lang="en">🤖 AI News & Updates</h2>
+            <h2 class="section-title" data-lang="zh" style="display: none;">🤖 AI 新闻与更新</h2>
+            <div class="cards-grid">
+                <div class="card news-card">
+                    <span class="news-source">OutYet.ai</span>
+                    <div class="news-time">2026-12-03</div>
+                    <a href="https://outyet.ai/news" class="card-title" target="_blank" data-lang="en">Amazon Releases Ergo: A 1.1T Parameter Open-Weight Model for Long-Horizon Agents</a>
+                    <a href="https://outyet.ai/news" class="card-title" target="_blank" data-lang="zh" style="display: none;">亚马逊发布 Ergo：一个拥有 1.1 万亿参数的开源权重模型，专为长程智能体设计</a>
+                    <p class="card-description" data-lang="en">Amazon has launched Ergo, its first massive open-weight model (1.1T parameters), specifically optimized for complex, long-horizon agentic tasks that require stability over extended execution paths.</p>
+                    <p class="card-description" data-lang="zh" style="display: none;">亚马逊推出了 Ergo，这是其首个大规模开源权重模型（1.1 万亿参数），专门针对需要长时间执行路径稳定性且复杂的长程智能体任务进行了优化。</p>
+                </div>
+                <div class="card news-card">
+                    <span class="news-source">Ai2</span>
+                    <div class="news-time">2026-12-03</div>
+                    <a href="https://allenai.org/blog/molmoweb2" class="card-title" target="_blank" data-lang="en">MolmoWeb 2 Advances Visual Web Agents via Reinforcement Learning</a>
+                    <a href="https://allenai.org/blog/molmoweb2" class="card-title" target="_blank" data-lang="zh" style="display: none;">MolmoWeb 2 通过强化学习提升视觉网页智能体能力</a>
+                    <p class="card-description" data-lang="en">Ai2 introduces MolmoWeb 2, an open family of visual web agents (up to 27B) using RL to handle complex browsing, outperforming several proprietary benchmarks in web navigation.</p>
+                    <p class="card-description" data-lang="zh" style="display: none;">Ai2 推出了 MolmoWeb 2，这是一个开源的视觉网页智能体系列（最高 27B 参数），利用强化学习处理复杂浏览任务，在网页导航的多项基准测试中超越了部分闭源模型。</p>
+                </div>
+                <div class="card news-card">
+                    <span class="news-source">AITNT</span>
+                    <div class="news-time">2026-12-03</div>
+                    <a href="https://www.aitntnews.com/ainews/zh-CN" class="card-title" target="_blank" data-lang="en">Kling 4.0 Introduces 8K Image Gen and 10-bit HDR Video</a>
+                    <a href="https://www.aitntnews.com/ainews/zh-CN" class="card-title" target="_blank" data-lang="zh" style="display: none;">快手可灵 4.0 支持 8K 图像生成与 10-bit HDR 视频</a>
+                    <p class="card-description" data-lang="en">Kling 4.0 has upgraded its output capabilities to native 8K image generation and 10-bit HDR for 4K/1080p video, pushing AI video closer to cinema-grade color depth.</p>
+                    <p class="card-description" data-lang="zh" style="display: none;">可灵 4.0 升级了输出能力，支持原生 8K 图像生成以及 4K/1080p 视频的 10-bit HDR，将 AI 视频推向电影级的色彩深度。</p>
+                </div>
+                <div class="card news-card">
+                    <span class="news-source">AI Radar</span>
+                    <div class="news-time">2026-12-03</div>
+                    <a href="https://www.airadar.tv/ai-radar/cnai" class="card-title" target="_blank" data-lang="en">Tencent Hy3D 3.6 Enables Professional 2M-Face 3D Models</a>
+                    <a href="https://www.airadar.tv/ai-radar/cnai" class="card-title" target="_blank" data-lang="zh" style="display: none;">腾讯 Hy3D 3.6 实现专业级 200 万面 3D 模型生成</a>
+                    <p class="card-description" data-lang="en">Hy3D 3.6 now supports generating 3D assets with up to 2 million faces and 8K textures, aiming for direct integration into professional 3D production pipelines.</p>
+                    <p class="card-description" data-lang="zh" style="display: none;">Hy3D 3.6 现在支持生成拥有高达 200 万个面和 8K 纹理的 3D 资产，旨在直接集成到专业 3D 生产管线中。</p>
+                </div>
+                <div class="card news-card">
+                    <span class="news-source">4.1 Media</span>
+                    <div class="news-time">2026-12-03</div>
+                    <a href="https://fourone.media/en/" class="card-title" target="_blank" data-lang="en">DominoPlanner Makes Physical Dynamics Programmable in AI Video</a>
+                    <a href="https://fourone.media/en/" class="card-title" target="_blank" data-lang="zh" style="display: none;">DominoPlanner 使 AI 视频中的物理动态可编程</a>
+                    <p class="card-description" data-lang="en">DominoPlanner uses executable plans to ensure physical and causal consistency in generated videos, allowing users to 'program' how objects interact based on physics.</p>
+                    <p class="card-description" data-lang="zh" style="display: none;">DominoPlanner 通过可执行计划来确保生成视频中的物理和因果一致性，允许用户根据物理规律“编程”对象如何交互。</p>
+                </div>
+            </div>
+        </section>
+
+        <section class="section">
+            <h2 class="section-title" data-lang="en">💡 Daily Insight</h2>
+            <h2 class="section-title" data-lang="zh" style="display: none;">💡 每日洞察</h2>
+            <div class="cards-grid">
+                <div class="insight-card">
+                    <div class="insight-content" data-lang="en">December 3rd reveals a decisive pivot from 'Generative AI' to 'Agentic Production'. We aren't just seeing better models, but the construction of a professional-grade infrastructure. Amazon's Ergo (1.1T) and MolmoWeb 2 are building the 'brains' for long-term stability and real-world interaction. Simultaneously, the 3D and Video space is moving from 'impressive demos' to 'production assets'—Tencent's 2M-face models and Kling's HDR output are designed for the studio, not the social feed. The unifying thread is 'controllability': whether it's through RL in web browsing, executable plans in video physics, or MCP servers for headless 3D software, the goal is to replace stochastic 'guessing' with deterministic 'engineering'.</div>
+                    <div class="insight-content" data-lang="zh" style="display: none;">12 月 3 日揭示了从“生成式 AI”向“智能体化生产”的决定性转向。我们看到的不仅是更好的模型，而是专业级基础设施的构建。亚马逊的 Ergo (1.1T) 和 MolmoWeb 2 正在为长程稳定性和真实世界交互构建“大脑”。与此同时，3D 和视频领域正从“令人惊叹的 Demo”转向“生产级资产”——腾讯的 200 万面模型和可灵的 HDR 输出是为工作室而非社交媒体设计的。贯穿其中的主线是“可控性”：无论是网页浏览中的 RL、视频物理中的可执行计划，还是无头 3D 软件的 MCP 服务器，目标都是用确定性的“工程”取代随机的“猜测”。</div>
+                </div>
+            </div>
+        </section>
+
+        <footer>
+            <p data-lang="en">Generated automatically • Daily AI News Digest</p>
+            <p data-lang="zh" style="display: none;">自动生成 • 每日 AI 新闻摘要</p>
+        </footer>
+    </div>
+    
+    <script>
+        // Language switcher functionality
+        function switchLang(lang) {
+            // Update active button state
+            document.querySelectorAll('.lang-btn').forEach(btn => {
+                btn.classList.remove('active');
+                if (btn.getAttribute('data-lang') === lang) {
+                    btn.classList.add('active');
+                }
+            });
+            
+            // Show/hide content based on language (skip buttons)
+            document.querySelectorAll('[data-lang]').forEach(el => {
+                if (el.tagName === 'BUTTON') return; // Skip language buttons
+                if (el.getAttribute('data-lang') === lang) {
+                    // For section titles (H2), use flex display
+                    if (el.classList.contains('section-title')) {
+                        el.style.display = 'flex';
+                    } else {
+                        // For other elements, remove inline display to use CSS default
+                        el.style.display = '';
+                    }
+                } else {
+                    el.style.display = 'none';
+                }
+            });
+            
+            // Save preference to localStorage
+            localStorage.setItem('preferred-lang', lang);
+        }
+        
+        // Load saved preference on page load
+        document.addEventListener('DOMContentLoaded', function() {
+            const savedLang = localStorage.getItem('preferred-lang');
+            if (savedLang && savedLang !== 'en') {
+                switchLang(savedLang);
+            }
+        });
+    </script>
+
+    <!-- AI Assistant Widget -->
+    <link rel="stylesheet" href="../css/ai-assistant.css">
+    <script src="../js/ai-assistant-constants.js"></script>
+    <script src="../js/ai-assistant-storage.js"></script>
+    <script src="../js/ai-assistant-positioning.js"></script>
+    <script src="../js/ai-assistant-dom-utils.js"></script>
+    <script src="../js/ai-assistant-templates.js"></script>
+    <script src="../js/ai-assistant-config.js"></script>
+    <script src="../js/ai-assistant.js"></script>
+</body>
+</html>

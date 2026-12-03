@@ -1,0 +1,126 @@
+{
+  "date": "2026-12-03",
+  "github_repos": [
+    {
+      "name": "wrong-nebula/forma",
+      "url": "https://github.com/wrong-nebula/forma",
+      "description": {
+        "en": "A 1.2 MB pure-Rust rewrite of headless Blender built for AI agents — 3D B-rep modeling engine, CLI, and MCP server",
+        "zh": "一个仅 1.2 MB 的纯 Rust 重写的无头 Blender，专为 AI 智能体构建 —— 包含 3D B-rep 建模引擎、CLI 和 MCP 服务器"
+      },
+      "stars": "2615",
+      "forks": "216"
+    },
+    {
+      "name": "lumtekvn/lumreels",
+      "url": "https://github.com/lumtekvn/lumreels",
+      "description": {
+        "en": "Text to vertical video in 100+ styles: AI codes each scene (HTML/SVG/WebGL), renders a 9:16 MP4 with music and English/Vietnamese voice. MCP, CLI and REST for AI agents.",
+        "zh": "文本转 100+ 风格的短视频：AI 为每个场景编写代码 (HTML/SVG/WebGL)，渲染为带有音乐和英/越语配音的 9:16 MP4。支持 MCP、CLI 和 REST API 供 AI 智能体使用。"
+      },
+      "stars": "432",
+      "forks": "169"
+    },
+    {
+      "name": "Monesgoda/AgntX-Hunter",
+      "url": "https://github.com/Monesgoda/AgntX-Hunter",
+      "description": {
+        "en": "penetration-testing / Bug Hunting / Red team agent framework for OpenCode — 17 scope-gated agents, evidence-first validation, mandatory human review.",
+        "zh": "面向 OpenCode 的渗透测试/漏洞猎手/红队智能体框架 —— 包含 17 个范围受控的智能体，采用证据优先验证和强制人工审核机制。"
+      },
+      "stars": "239",
+      "forks": "50"
+    }
+  ],
+  "ai_news": [
+    {
+      "title": {
+        "en": "Amazon Releases Ergo: A 1.1T Parameter Open-Weight Model for Long-Horizon Agents",
+        "zh": "亚马逊发布 Ergo：一个拥有 1.1 万亿参数的开源权重模型，专为长程智能体设计"
+      },
+      "url": "https://outyet.ai/news",
+      "source": "OutYet.ai",
+      "time": "2026-12-03",
+      "description": {
+        "en": "Amazon has launched Ergo, its first massive open-weight model (1.1T parameters), specifically optimized for complex, long-horizon agentic tasks that require stability over extended execution paths.",
+        "zh": "亚马逊推出了 Ergo，这是其首个大规模开源权重模型（1.1 万亿参数），专门针对需要长时间执行路径稳定性且复杂的长程智能体任务进行了优化。"
+      },
+      "insight": {
+        "en": "This marks a significant shift in Amazon's strategy toward open-weights to compete with Meta's Llama. By focusing on 'long-horizon' stability, Ergo attempts to solve the 'agent drift' problem where models lose track of the goal in multi-step tasks, directly challenging the utility of proprietary frontier models for enterprise agent workflows.",
+        "zh": "这标志着亚马逊为了与 Meta 的 Llama 竞争，在开源权重策略上发生了重大转变。通过专注于“长程”稳定性，Ergo 试图解决智能体在多步任务中丢失目标的“智能体漂移”问题，直接挑战了闭源前沿模型在企业级智能体工作流中的实用性。"
+      }
+    },
+    {
+      "title": {
+        "en": "MolmoWeb 2 Advances Visual Web Agents via Reinforcement Learning",
+        "zh": "MolmoWeb 2 通过强化学习提升视觉网页智能体能力"
+      },
+      "url": "https://allenai.org/blog/molmoweb2",
+      "source": "Ai2",
+      "time": "2026-12-03",
+      "description": {
+        "en": "Ai2 introduces MolmoWeb 2, an open family of visual web agents (up to 27B) using RL to handle complex browsing, outperforming several proprietary benchmarks in web navigation.",
+        "zh": "Ai2 推出了 MolmoWeb 2，这是一个开源的视觉网页智能体系列（最高 27B 参数），利用强化学习处理复杂浏览任务，在网页导航的多项基准测试中超越了部分闭源模型。"
+      },
+      "insight": {
+        "en": "The use of RL here is critical—moving from 'predicting the next click' to 'optimizing for the end goal'. This mirrors the 'o1-style' reasoning shift but applied to UI interaction. It suggests that the next frontier for web agents isn't just better vision, but a systematic way to 'try, fail, and correct' in real-time browser environments.",
+        "zh": "这里使用强化学习至关重要——从“预测下一次点击”转向“优化最终目标”。这反映了类似于 o1 的推理模式转向，但应用于 UI 交互。这表明网页智能体的下一个前沿不仅仅是更好的视觉能力，而是在实时浏览器环境中“尝试、失败并纠正”的系统化能力。"
+      }
+    },
+    {
+      "title": {
+        "en": "Kling 4.0 Introduces 8K Image Gen and 10-bit HDR Video",
+        "zh": "快手可灵 4.0 支持 8K 图像生成与 10-bit HDR 视频"
+      },
+      "url": "https://www.aitntnews.com/ainews/zh-CN",
+      "source": "AITNT",
+      "time": "2026-12-03",
+      "description": {
+        "en": "Kling 4.0 has upgraded its output capabilities to native 8K image generation and 10-bit HDR for 4K/1080p video, pushing AI video closer to cinema-grade color depth.",
+        "zh": "可灵 4.0 升级了输出能力，支持原生 8K 图像生成以及 4K/1080p 视频的 10-bit HDR，将 AI 视频推向电影级的色彩深度。"
+      },
+      "insight": {
+        "en": "While others focus on duration or physics (like DominoPlanner), Kling is doubling down on 'visual fidelity'. 10-bit HDR is a professional requirement for color grading; this signals Kling's intent to move from 'viral clips' to actual B2B production pipelines for advertising and film.",
+        "zh": "当其他厂商专注于时长或物理特性（如 DominoPlanner）时，可灵在强化“视觉保真度”。10-bit HDR 是专业调色的刚需；这标志着可灵意图从生成“病毒式短片”转向面向广告和电影的 B2B 专业制作管线。"
+      }
+    },
+    {
+      "title": {
+        "en": "Tencent Hy3D 3.6 Enables Professional 2M-Face 3D Models",
+        "zh": "腾讯 Hy3D 3.6 实现专业级 200 万面 3D 模型生成"
+      },
+      "url": "https://www.airadar.tv/ai-radar/cnai",
+      "source": "AI Radar",
+      "time": "2026-12-03",
+      "description": {
+        "en": "Hy3D 3.6 now supports generating 3D assets with up to 2 million faces and 8K textures, aiming for direct integration into professional 3D production pipelines.",
+        "zh": "Hy3D 3.6 现在支持生成拥有高达 200 万个面和 8K 纹理的 3D 资产，旨在直接集成到专业 3D 生产管线中。"
+      },
+      "insight": {
+        "en": "The jump to 2M faces is an order of magnitude above early AI mesh generators. Combined with tools like Forma (headless Blender for agents), we are seeing the emergence of an 'end-to-end AI 3D pipeline': Agent (idea) -> Hy3D (high-res asset) -> Forma (assembly/editing).",
+        "zh": "跳跃至 200 万面比早期的 AI 网格生成器高出一个数量级。结合 Forma（面向智能体的无头 Blender）等工具，我们正看到一个“端到端 AI 3D 管线”的出现：智能体（创意）-> Hy3D（高精资产）-> Forma（组装/编辑）。"
+      }
+    },
+    {
+      "title": {
+        "en": "DominoPlanner Makes Physical Dynamics Programmable in AI Video",
+        "zh": "DominoPlanner 使 AI 视频中的物理动态可编程"
+      },
+      "url": "https://fourone.media/en/",
+      "source": "4.1 Media",
+      "time": "2026-12-03",
+      "description": {
+        "en": "DominoPlanner uses executable plans to ensure physical and causal consistency in generated videos, allowing users to 'program' how objects interact based on physics.",
+        "zh": "DominoPlanner 通过可执行计划来确保生成视频中的物理和因果一致性，允许用户根据物理规律“编程”对象如何交互。"
+      },
+      "insight": {
+        "en": "This solves the 'hallucinated physics' problem (e.g., objects merging or floating) by introducing a symbolic planning layer before the diffusion process. It represents a hybrid approach: Symbolic AI for causality + Connectionist AI for rendering.",
+        "zh": "这通过在扩散过程之前引入符号规划层，解决了“物理幻觉”问题（例如物体融合或漂浮）。它代表了一种混合方法：符号 AI 处理因果关系 + 连接主义 AI 处理渲染。"
+      }
+    }
+  ],
+  "insight_analysis": {
+    "en": "December 3rd reveals a decisive pivot from 'Generative AI' to 'Agentic Production'. We aren't just seeing better models, but the construction of a professional-grade infrastructure. Amazon's Ergo (1.1T) and MolmoWeb 2 are building the 'brains' for long-term stability and real-world interaction. Simultaneously, the 3D and Video space is moving from 'impressive demos' to 'production assets'—Tencent's 2M-face models and Kling's HDR output are designed for the studio, not the social feed. The unifying thread is 'controllability': whether it's through RL in web browsing, executable plans in video physics, or MCP servers for headless 3D software, the goal is to replace stochastic 'guessing' with deterministic 'engineering'.",
+    "zh": "12 月 3 日揭示了从“生成式 AI”向“智能体化生产”的决定性转向。我们看到的不仅是更好的模型，而是专业级基础设施的构建。亚马逊的 Ergo (1.1T) 和 MolmoWeb 2 正在为长程稳定性和真实世界交互构建“大脑”。与此同时，3D 和视频领域正从“令人惊叹的 Demo”转向“生产级资产”——腾讯的 200 万面模型和可灵的 HDR 输出是为工作室而非社交媒体设计的。贯穿其中的主线是“可控性”：无论是网页浏览中的 RL、视频物理中的可执行计划，还是无头 3D 软件的 MCP 服务器，目标都是用确定性的“工程”取代随机的“猜测”。"
+  }
+}
