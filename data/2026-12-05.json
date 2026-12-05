@@ -1,0 +1,143 @@
+{
+  "date": "2026-12-05",
+  "github_repos": [
+    {
+      "name": "sarvarbekabdupattoyev/dictator-win",
+      "url": "https://github.com/sarvarbekabdupattoyev/dictator-win",
+      "description": {
+        "en": "Dictator for Windows: an AI agent for your PC that types what you say. Dictation in any app, any model, Telegram under your rules.",
+        "zh": "Dictator for Windows：一个为你电脑服务的 AI 代理，可以将你的语音转化为输入。支持在任何应用中使用任何模型进行听写，并可通过 Telegram 根据你的规则进行控制。"
+      },
+      "stars": "754",
+      "forks": "5"
+    },
+    {
+      "name": "rinbayconra1977/mit-institute-free-ai-api",
+      "url": "https://github.com/rinbayconra1977/mit-institute-free-ai-api",
+      "description": {
+        "en": "Massachusetts Institute of Technology - Institute of AI. Free AI API: all top models (Claude, GPT, GLM) via one OpenAI-compatible endpoint. Free forever.",
+        "zh": "麻省理工学院 AI 研究所提供的免费 AI API：通过一个兼容 OpenAI 的端点调用所有顶级模型（Claude, GPT, GLM），永久免费。"
+      },
+      "stars": "567",
+      "forks": "13"
+    },
+    {
+      "name": "okimesem1983/blender-ai-mcp-addon",
+      "url": "https://github.com/okimesem1983/blender-ai-mcp-addon",
+      "description": {
+        "en": "AI assistant and MCP server for Blender: visual chat, scene tools, multi-agent workflows. Works with ChatGPT/GPT, Claude, Gemini, Ollama, OpenCode. Blender AI addon, copilot for 3D, bpy Python scripting, MCP integration.",
+        "zh": "Blender 的 AI 助手和 MCP 服务器：支持视觉聊天、场景工具和多代理工作流。兼容 ChatGPT/GPT, Claude, Gemini, Ollama, OpenCode。这是一款 Blender AI 插件，可作为 3D 创作的 Copilot，支持 bpy Python 脚本编写和 MCP 集成。"
+      },
+      "stars": "560",
+      "forks": "2"
+    }
+  ],
+  "ai_news": [
+    {
+      "title": {
+        "en": "Alibaba Launches Qwen4-35B-A3B MoE Model",
+        "zh": "阿里巴巴发布 Qwen4-35B-A3B MoE 模型"
+      },
+      "url": "https://tokenreporter.ai/editions/2026-12-04",
+      "source": "Token Reporter",
+      "time": "2026-12-04",
+      "description": {
+        "en": "Alibaba released Qwen4-35B-A3B, an open-weight MoE model supporting text, images, and video with a native 1M token context window, optimized for on-device deployment at 1/6th the cost of predecessors.",
+        "zh": "阿里巴巴发布了 Qwen4-35B-A3B，这是一个开源权重 MoE 模型，支持文本、图像和视频，原生上下文窗口达 100 万 token，并针对端侧部署进行了优化，成本仅为前代模型的六分之一。"
+      },
+      "insight": {
+        "en": "Qwen4's aggressive cost reduction (6x cheaper) and MoE architecture signal a shift where Chinese open-weight models are not just matching frontier capabilities but are actively undercutting them on efficiency. The 1M context window brings 'long-context reasoning' to edge devices, challenging the dominance of cloud-only heavyweights.",
+        "zh": "Qwen4 激进的成本降低（成本降至 1/6）和 MoE 架构标志着中国开源权重模型不仅在能力上追赶前沿实验室，而且在效率上正积极实施‘价格战’。100 万 token 的上下文窗口将‘长文本推理’带到了端侧设备，直接挑战了仅依赖云端的巨头地位。"
+      }
+    },
+    {
+      "title": {
+        "en": "Google Releases MedGemma 2 for Clinical AI",
+        "zh": "谷歌发布面向临床 AI 的 MedGemma 2"
+      },
+      "url": "https://byobot.ai/ai-news/ai-daily-newsstand-december-5-2026",
+      "source": "BYOBot",
+      "time": "2026-12-05",
+      "description": {
+        "en": "Built on Gemma 4, MedGemma 2 comes in 26B MoE (server) and 4B (offline phone) versions, specializing in patient record retrieval (SQL/FHIR) and clinical scoring.",
+        "zh": "MedGemma 2 基于 Gemma 4 构建，提供 26B MoE（服务器端）和 4B（手机离线端）两个版本，专注于患者记录检索（SQL/FHIR）和临床评分。"
+      },
+      "insight": {
+        "en": "The bifurcation into server-grade and phone-grade models shows Google's strategy to embed AI into the actual point-of-care. By specializing in FHIR/SQL, Google is moving past generic chat toward structured medical data agency—a critical step for HIPAA-compliant, high-reliability healthcare AI.",
+        "zh": "将模型分为服务器级和手机级显示了谷歌将 AI 嵌入实际诊疗环节的策略。通过在 FHIR/SQL 等结构化医疗数据上进行专项优化，谷歌正从通用聊天转向结构化医疗数据代理，这是实现符合 HIPAA 标准、高可靠性医疗 AI 的关键一步。"
+      }
+    },
+    {
+      "title": {
+        "en": "Cognition Raises $3B at $78B Valuation for 'AI Coworkers'",
+        "zh": "Cognition 融资 30 亿美元，估值达 780 亿美元，主攻‘AI 同事’"
+      },
+      "url": "https://www.distillintelligence.com/briefings/ai-leaders-2026-12-04",
+      "source": "Distill",
+      "time": "2026-12-04",
+      "description": {
+        "en": "The makers of Devin secured $3 billion in funding to scale their vision of autonomous AI agents that act as full-time digital coworkers rather than simple assistants.",
+        "zh": "Devin 的创造者获得了 30 亿美元的融资，旨在扩展其愿景，将 AI 代理打造为全职数字化‘同事’而非简单的助手。"
+      },
+      "insight": {
+        "en": "A $78B valuation for a company centered on 'AI coworkers' suggests that venture capital is betting heavily on the shift from 'copilots' (assistants) to 'agents' (autonomous executors). This mirrors the trend seen in OpenBMB's local agent models, indicating a market-wide consensus that autonomy is the next value frontier.",
+        "zh": "一家以‘AI 同事’为核心的公司获得 780 亿美元估值，表明风险投资正重注从‘Copilot’（助手）向‘Agent’（自主执行者）的转变。这与 OpenBMB 推出的本地代理模型趋势相呼应，表明市场已达成共识：自主性是下一个价值前沿。"
+      }
+    },
+    {
+      "title": {
+        "en": "OpenAI Misses Q4 Revenue Targets Amid Funding Struggles",
+        "zh": "OpenAI 第四季度营收未达预期，面临融资困难"
+      },
+      "url": "https://byobot.ai/ai-news/ai-daily-newsstand-december-5-2026",
+      "source": "BYOBot",
+      "time": "2026-12-05",
+      "description": {
+        "en": "Reports indicate OpenAI missed its Q4 revenue target by approximately 20%, leading to a delayed IPO (now H1 2027) and difficulties in raising new capital.",
+        "zh": "报告显示 OpenAI 第四季度营收比目标低约 20%，导致 IPO 推迟至 2027 年上半年，且在募集新资金方面遇到困难。"
+      },
+      "insight": {
+        "en": "This revenue miss coincides with the 'Cheap Tier' shift. As high-capability open-weight models (like Qwen 4) erode the moat of proprietary frontier models, the premium pricing power of OpenAI is being tested. The market is no longer paying a 'frontier tax' if a 'good enough' open model exists.",
+        "zh": "此次营收未达标与‘廉价层’（Cheap Tier）的趋势相吻合。随着高性能开源权重模型（如 Qwen 4）侵蚀闭源前沿模型的护城河，OpenAI 的溢价定价能力正受到挑战。如果市场存在‘足够好’的开源模型，用户将不再愿意支付‘前沿税’。"
+      }
+    },
+    {
+      "title": {
+        "en": "Tech Giants Urge Transition to Post-Quantum Cryptography",
+        "zh": "科技巨头敦促转向后量子加密标准"
+      },
+      "url": "https://ai.info/daily/2026-12-05",
+      "source": "AI.info",
+      "time": "2026-12-05",
+      "description": {
+        "en": "Amazon, Google, Microsoft, and OpenAI signed a joint statement urging a rapid transition to NIST's post-quantum encryption standards following NSA advice.",
+        "zh": "亚马逊、谷歌、微软和 OpenAI 签署联合声明，在收到 NSA 建议后，敦促快速过渡到 NIST 的后量子加密标准。"
+      },
+      "insight": {
+        "en": "While AI dominates the news, this move reveals the underlying anxiety about 'Harvest Now, Decrypt Later' attacks. The collaboration between rivals OpenAI and Google here underscores that quantum-readiness is a systemic risk that outweighs individual competitive advantages.",
+        "zh": "尽管 AI 占据新闻头条，但此举揭示了对‘现在拦截，以后解密’（Harvest Now, Decrypt Later）攻击的深层焦虑。OpenAI 和谷歌等竞争对手在此达成协作，强调了量子就绪是一项系统性风险，其重要性超过了单个公司的竞争优势。"
+      }
+    },
+    {
+      "title": {
+        "en": "Apple Sues OpenAI Over Trade Secret Theft",
+        "zh": "苹果起诉 OpenAI 窃取商业秘密"
+      },
+      "url": "https://byobot.ai/ai-news/ai-daily-newsstand-december-5-2026",
+      "source": "BYOBot",
+      "time": "2026-12-05",
+      "description": {
+        "en": "Apple has filed a lawsuit against OpenAI, alleging the theft of 481 trade secrets.",
+        "zh": "苹果公司已对 OpenAI 提起诉讼，指控其窃取了 481 项商业秘密。"
+      },
+      "insight": {
+        "en": "This lawsuit signals a breakdown in the symbiotic relationship between platform owners (Apple) and model providers (OpenAI). As Apple integrates more native AI into iOS, the tension between using third-party frontier models and protecting its own ecosystem secrets has reached a breaking point.",
+        "zh": "这场诉讼标志着平台持有者（苹果）与模型提供商（OpenAI）之间共生关系的破裂。随着苹果在 iOS 中集成更多原生 AI，使用第三方前沿模型与保护自身生态秘密之间的矛盾已达到临界点。"
+      }
+    }
+  ],
+  "insight_analysis": {
+    "en": "December 5th marks a pivotal moment in the 'Commoditization of Intelligence.' The day's narrative is dominated by the collapse of the 'Frontier Moat.' On one side, we see Alibaba's Qwen 4 delivering frontier-level long-context MoE capabilities at 1/6th the cost, and on the other, OpenAI facing a 20% revenue miss and funding hurdles. The era where simply having the 'smartest' model guaranteed a monopoly is ending. In its place, the industry is pivoting toward two poles: hyper-specialization (Google's MedGemma 2 targeting clinical SQL/FHIR) and hyper-autonomy (Cognition's $78B bet on 'AI Coworkers'). The overarching pattern is clear: intelligence is becoming a cheap commodity, and the real value is migrating to the agentic execution layer and specialized domain integration.",
+    "zh": "12 月 5 日标志着‘智能商品化’的一个关键时刻。当天的叙事主轴是‘前沿护城河’的崩塌。一方面，阿里巴巴的 Qwen 4 以前代六分之一的成本提供了前沿级别的长文本 MoE 能力；另一方面，OpenAI 面临 20% 的营收缺口和融资困难。仅仅拥有‘最聪明’模型就能保证垄断的时代正在结束。取而代之的是，行业正向两个极点转移：极致专业化（谷歌 MedGemma 2 瞄准临床 SQL/FHIR）和极致自主化（Cognition 对‘AI 同事’的 780 亿美元重注）。整体模式非常清晰：智能正在变成一种廉价商品，真正的价值正在向代理执行层和专项领域集成迁移。"
+  }
+}

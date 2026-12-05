@@ -1,0 +1,474 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>AI News Digest - December 05, 2026</title>
+    <style>
+        * {
+            margin: 0;
+            padding: 0;
+            box-sizing: border-box;
+        }
+        
+        body {
+            font-family: -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, Oxygen, Ubuntu, Cantarell, sans-serif;
+            background: linear-gradient(135deg, #0f0c29 0%, #302b63 50%, #24243e 100%);
+            min-height: 100vh;
+            color: #e0e0e0;
+            line-height: 1.6;
+        }
+        
+        .container {
+            max-width: 1200px;
+            margin: 0 auto;
+            padding: 40px 20px;
+        }
+        
+        header {
+            text-align: center;
+            margin-bottom: 30px;
+            padding: 40px 0 20px 0;
+            border-bottom: 1px solid rgba(255, 255, 255, 0.1);
+            position: relative;
+        }
+        
+        h1 {
+            font-size: 3rem;
+            font-weight: 700;
+            background: linear-gradient(90deg, #00d4ff, #7b2cbf);
+            -webkit-background-clip: text;
+            -webkit-text-fill-color: transparent;
+            background-clip: text;
+            margin-bottom: 15px;
+            letter-spacing: -1px;
+        }
+        
+        .date-badge {
+            display: inline-block;
+            background: rgba(255, 255, 255, 0.1);
+            backdrop-filter: blur(10px);
+            padding: 10px 25px;
+            border-radius: 30px;
+            font-size: 1rem;
+            color: #00d4ff;
+            border: 1px solid rgba(0, 212, 255, 0.3);
+        }
+        
+        /* Language Switcher */
+        .lang-switcher {
+            position: absolute;
+            top: 20px;
+            right: 20px;
+            display: flex;
+            gap: 8px;
+            background: rgba(255, 255, 255, 0.05);
+            padding: 6px;
+            border-radius: 24px;
+            border: 1px solid rgba(255, 255, 255, 0.1);
+        }
+        
+        .lang-btn {
+            padding: 8px 16px;
+            border: none;
+            background: transparent;
+            color: #888;
+            font-size: 0.9rem;
+            cursor: pointer;
+            border-radius: 18px;
+            transition: all 0.3s ease;
+            font-weight: 500;
+        }
+        
+        .lang-btn:hover {
+            color: #fff;
+            background: rgba(255, 255, 255, 0.1);
+        }
+        
+        .lang-btn.active {
+            background: linear-gradient(135deg, #00d4ff, #7b2cbf);
+            color: #fff;
+            box-shadow: 0 4px 15px rgba(0, 212, 255, 0.3);
+        }
+        
+        .section {
+            margin-bottom: 60px;
+        }
+        
+        .section-title {
+            font-size: 1.8rem;
+            margin-bottom: 30px;
+            display: flex;
+            align-items: center;
+            gap: 12px;
+            color: #fff;
+        }
+        
+        .section-title span {
+            font-size: 2rem;
+        }
+        
+        .cards-grid {
+            display: grid;
+            grid-template-columns: repeat(auto-fit, minmax(350px, 1fr));
+            gap: 25px;
+        }
+        
+        .card {
+            background: rgba(255, 255, 255, 0.05);
+            backdrop-filter: blur(10px);
+            border-radius: 16px;
+            padding: 25px;
+            border: 1px solid rgba(255, 255, 255, 0.1);
+            transition: all 0.3s ease;
+            position: relative;
+            overflow: hidden;
+        }
+        
+        .card::before {
+            content: '';
+            position: absolute;
+            top: 0;
+            left: 0;
+            right: 0;
+            height: 3px;
+            background: linear-gradient(90deg, #00d4ff, #7b2cbf);
+            opacity: 0;
+            transition: opacity 0.3s ease;
+        }
+        
+        .card:hover {
+            transform: translateY(-5px);
+            box-shadow: 0 20px 40px rgba(0, 0, 0, 0.3);
+            border-color: rgba(0, 212, 255, 0.3);
+        }
+        
+        .card:hover::before {
+            opacity: 1;
+        }
+        
+        .card-header {
+            display: flex;
+            justify-content: space-between;
+            align-items: flex-start;
+            margin-bottom: 15px;
+        }
+        
+        .card-title {
+            font-size: 1.3rem;
+            font-weight: 600;
+            color: #fff;
+            text-decoration: none;
+            display: block;
+            margin-bottom: 5px;
+            transition: color 0.2s ease;
+        }
+        
+        .card-title:hover {
+            color: #00d4ff;
+        }
+        
+        .card-meta {
+            display: flex;
+            gap: 15px;
+            font-size: 0.85rem;
+            color: #888;
+        }
+        
+        .meta-item {
+            display: flex;
+            align-items: center;
+            gap: 5px;
+        }
+        
+        .meta-item span {
+            color: #ffd700;
+        }
+        
+        .card-description {
+            color: #b0b0b0;
+            font-size: 0.95rem;
+            line-height: 1.6;
+        }
+        
+        .news-card .card-title {
+            font-size: 1.15rem;
+            margin-top: 10px;
+        }
+        
+        .news-source {
+            display: inline-block;
+            background: rgba(0, 212, 255, 0.15);
+            color: #00d4ff;
+            padding: 4px 12px;
+            border-radius: 20px;
+            font-size: 0.75rem;
+            font-weight: 500;
+        }
+        
+        .news-time {
+            color: #888;
+            font-size: 0.8rem;
+            margin-top: 8px;
+            margin-bottom: 5px;
+        }
+        
+        /* Insight Section */
+        .insight-card {
+            background: linear-gradient(135deg, rgba(233, 69, 96, 0.15) 0%, rgba(123, 44, 191, 0.15) 100%);
+            border: 1px solid rgba(233, 69, 96, 0.3);
+            border-radius: 16px;
+            padding: 30px;
+            position: relative;
+            overflow: hidden;
+            grid-column: 1 / -1;
+        }
+        
+        .insight-card::before {
+            content: '';
+            position: absolute;
+            top: 0;
+            left: 0;
+            right: 0;
+            height: 4px;
+            background: linear-gradient(90deg, #e94560 0%, #7b2cbf 100%);
+        }
+        
+        .insight-content {
+            font-size: 1.15rem;
+            line-height: 1.9;
+            color: #f0f0f0;
+            font-style: italic;
+            position: relative;
+            padding-left: 25px;
+            border-left: 3px solid #e94560;
+        }
+        
+        .insight-content::before {
+            content: '"';
+            position: absolute;
+            left: -8px;
+            top: -15px;
+            font-size: 4rem;
+            color: #e94560;
+            opacity: 0.4;
+            font-family: Georgia, serif;
+            line-height: 1;
+        }
+        
+        footer {
+            text-align: center;
+            padding: 40px 0;
+            border-top: 1px solid rgba(255, 255, 255, 0.1);
+            color: #666;
+            font-size: 0.9rem;
+        }
+        
+        footer a {
+            color: #00d4ff;
+            text-decoration: none;
+        }
+        
+        @media (max-width: 768px) {
+            h1 {
+                font-size: 2rem;
+            }
+            
+            .lang-switcher {
+                position: relative;
+                top: auto;
+                right: auto;
+                margin: 20px auto;
+                justify-content: center;
+            }
+            
+            .cards-grid {
+                grid-template-columns: 1fr;
+            }
+            
+            .section-title {
+                font-size: 1.4rem;
+            }
+        }
+    </style>
+</head>
+<body>
+    <div class="container">
+        <header>
+            <div class="lang-switcher">
+                <button class="lang-btn active" data-lang="en" onclick="switchLang('en')">English</button>
+                <button class="lang-btn" data-lang="zh" onclick="switchLang('zh')">中文</button>
+            </div>
+            <h1>🤖 Daily AI News Digest</h1>
+            <div class="date-badge">📅 December 05, 2026</div>
+        </header>
+
+        <section class="section">
+            <h2 class="section-title" data-lang="en">🐙 Trending GitHub Repositories</h2>
+            <h2 class="section-title" data-lang="zh" style="display: none;">🐙 热门 GitHub 仓库</h2>
+            <div class="cards-grid">
+                <div class="card">
+                    <div class="card-header">
+                        <div>
+                            <a href="https://github.com/sarvarbekabdupattoyev/dictator-win" class="card-title" target="_blank">sarvarbekabdupattoyev/dictator-win</a>
+                            <div class="card-meta">
+                                <div class="meta-item"><span>⭐</span> 754 stars</div>
+                                <div class="meta-item"><span>🍴</span> 5 forks</div>
+                            </div>
+                        </div>
+                    </div>
+                    <p class="card-description" data-lang="en">Dictator for Windows: an AI agent for your PC that types what you say. Dictation in any app, any model, Telegram under your rules.</p>
+                    <p class="card-description" data-lang="zh" style="display: none;">Dictator for Windows：一个为你电脑服务的 AI 代理，可以将你的语音转化为输入。支持在任何应用中使用任何模型进行听写，并可通过 Telegram 根据你的规则进行控制。</p>
+                </div>
+                <div class="card">
+                    <div class="card-header">
+                        <div>
+                            <a href="https://github.com/rinbayconra1977/mit-institute-free-ai-api" class="card-title" target="_blank">rinbayconra1977/mit-institute-free-ai-api</a>
+                            <div class="card-meta">
+                                <div class="meta-item"><span>⭐</span> 567 stars</div>
+                                <div class="meta-item"><span>🍴</span> 13 forks</div>
+                            </div>
+                        </div>
+                    </div>
+                    <p class="card-description" data-lang="en">Massachusetts Institute of Technology - Institute of AI. Free AI API: all top models (Claude, GPT, GLM) via one OpenAI-compatible endpoint. Free forever.</p>
+                    <p class="card-description" data-lang="zh" style="display: none;">麻省理工学院 AI 研究所提供的免费 AI API：通过一个兼容 OpenAI 的端点调用所有顶级模型（Claude, GPT, GLM），永久免费。</p>
+                </div>
+                <div class="card">
+                    <div class="card-header">
+                        <div>
+                            <a href="https://github.com/okimesem1983/blender-ai-mcp-addon" class="card-title" target="_blank">okimesem1983/blender-ai-mcp-addon</a>
+                            <div class="card-meta">
+                                <div class="meta-item"><span>⭐</span> 560 stars</div>
+                                <div class="meta-item"><span>🍴</span> 2 forks</div>
+                            </div>
+                        </div>
+                    </div>
+                    <p class="card-description" data-lang="en">AI assistant and MCP server for Blender: visual chat, scene tools, multi-agent workflows. Works with ChatGPT/GPT, Claude, Gemini, Ollama, OpenCode. Blender AI addon, copilot for 3D, bpy Python scripting, MCP integration.</p>
+                    <p class="card-description" data-lang="zh" style="display: none;">Blender 的 AI 助手和 MCP 服务器：支持视觉聊天、场景工具和多代理工作流。兼容 ChatGPT/GPT, Claude, Gemini, Ollama, OpenCode。这是一款 Blender AI 插件，可作为 3D 创作的 Copilot，支持 bpy Python 脚本编写和 MCP 集成。</p>
+                </div>
+            </div>
+        </section>
+
+        <section class="section">
+            <h2 class="section-title" data-lang="en">🤖 AI News & Updates</h2>
+            <h2 class="section-title" data-lang="zh" style="display: none;">🤖 AI 新闻与更新</h2>
+            <div class="cards-grid">
+                <div class="card news-card">
+                    <span class="news-source">Token Reporter</span>
+                    <div class="news-time">2026-12-04</div>
+                    <a href="https://tokenreporter.ai/editions/2026-12-04" class="card-title" target="_blank" data-lang="en">Alibaba Launches Qwen4-35B-A3B MoE Model</a>
+                    <a href="https://tokenreporter.ai/editions/2026-12-04" class="card-title" target="_blank" data-lang="zh" style="display: none;">阿里巴巴发布 Qwen4-35B-A3B MoE 模型</a>
+                    <p class="card-description" data-lang="en">Alibaba released Qwen4-35B-A3B, an open-weight MoE model supporting text, images, and video with a native 1M token context window, optimized for on-device deployment at 1/6th the cost of predecessors.</p>
+                    <p class="card-description" data-lang="zh" style="display: none;">阿里巴巴发布了 Qwen4-35B-A3B，这是一个开源权重 MoE 模型，支持文本、图像和视频，原生上下文窗口达 100 万 token，并针对端侧部署进行了优化，成本仅为前代模型的六分之一。</p>
+                </div>
+                <div class="card news-card">
+                    <span class="news-source">BYOBot</span>
+                    <div class="news-time">2026-12-05</div>
+                    <a href="https://byobot.ai/ai-news/ai-daily-newsstand-december-5-2026" class="card-title" target="_blank" data-lang="en">Google Releases MedGemma 2 for Clinical AI</a>
+                    <a href="https://byobot.ai/ai-news/ai-daily-newsstand-december-5-2026" class="card-title" target="_blank" data-lang="zh" style="display: none;">谷歌发布面向临床 AI 的 MedGemma 2</a>
+                    <p class="card-description" data-lang="en">Built on Gemma 4, MedGemma 2 comes in 26B MoE (server) and 4B (offline phone) versions, specializing in patient record retrieval (SQL/FHIR) and clinical scoring.</p>
+                    <p class="card-description" data-lang="zh" style="display: none;">MedGemma 2 基于 Gemma 4 构建，提供 26B MoE（服务器端）和 4B（手机离线端）两个版本，专注于患者记录检索（SQL/FHIR）和临床评分。</p>
+                </div>
+                <div class="card news-card">
+                    <span class="news-source">Distill</span>
+                    <div class="news-time">2026-12-04</div>
+                    <a href="https://www.distillintelligence.com/briefings/ai-leaders-2026-12-04" class="card-title" target="_blank" data-lang="en">Cognition Raises $3B at $78B Valuation for 'AI Coworkers'</a>
+                    <a href="https://www.distillintelligence.com/briefings/ai-leaders-2026-12-04" class="card-title" target="_blank" data-lang="zh" style="display: none;">Cognition 融资 30 亿美元，估值达 780 亿美元，主攻‘AI 同事’</a>
+                    <p class="card-description" data-lang="en">The makers of Devin secured $3 billion in funding to scale their vision of autonomous AI agents that act as full-time digital coworkers rather than simple assistants.</p>
+                    <p class="card-description" data-lang="zh" style="display: none;">Devin 的创造者获得了 30 亿美元的融资，旨在扩展其愿景，将 AI 代理打造为全职数字化‘同事’而非简单的助手。</p>
+                </div>
+                <div class="card news-card">
+                    <span class="news-source">BYOBot</span>
+                    <div class="news-time">2026-12-05</div>
+                    <a href="https://byobot.ai/ai-news/ai-daily-newsstand-december-5-2026" class="card-title" target="_blank" data-lang="en">OpenAI Misses Q4 Revenue Targets Amid Funding Struggles</a>
+                    <a href="https://byobot.ai/ai-news/ai-daily-newsstand-december-5-2026" class="card-title" target="_blank" data-lang="zh" style="display: none;">OpenAI 第四季度营收未达预期，面临融资困难</a>
+                    <p class="card-description" data-lang="en">Reports indicate OpenAI missed its Q4 revenue target by approximately 20%, leading to a delayed IPO (now H1 2027) and difficulties in raising new capital.</p>
+                    <p class="card-description" data-lang="zh" style="display: none;">报告显示 OpenAI 第四季度营收比目标低约 20%，导致 IPO 推迟至 2027 年上半年，且在募集新资金方面遇到困难。</p>
+                </div>
+                <div class="card news-card">
+                    <span class="news-source">AI.info</span>
+                    <div class="news-time">2026-12-05</div>
+                    <a href="https://ai.info/daily/2026-12-05" class="card-title" target="_blank" data-lang="en">Tech Giants Urge Transition to Post-Quantum Cryptography</a>
+                    <a href="https://ai.info/daily/2026-12-05" class="card-title" target="_blank" data-lang="zh" style="display: none;">科技巨头敦促转向后量子加密标准</a>
+                    <p class="card-description" data-lang="en">Amazon, Google, Microsoft, and OpenAI signed a joint statement urging a rapid transition to NIST's post-quantum encryption standards following NSA advice.</p>
+                    <p class="card-description" data-lang="zh" style="display: none;">亚马逊、谷歌、微软和 OpenAI 签署联合声明，在收到 NSA 建议后，敦促快速过渡到 NIST 的后量子加密标准。</p>
+                </div>
+                <div class="card news-card">
+                    <span class="news-source">BYOBot</span>
+                    <div class="news-time">2026-12-05</div>
+                    <a href="https://byobot.ai/ai-news/ai-daily-newsstand-december-5-2026" class="card-title" target="_blank" data-lang="en">Apple Sues OpenAI Over Trade Secret Theft</a>
+                    <a href="https://byobot.ai/ai-news/ai-daily-newsstand-december-5-2026" class="card-title" target="_blank" data-lang="zh" style="display: none;">苹果起诉 OpenAI 窃取商业秘密</a>
+                    <p class="card-description" data-lang="en">Apple has filed a lawsuit against OpenAI, alleging the theft of 481 trade secrets.</p>
+                    <p class="card-description" data-lang="zh" style="display: none;">苹果公司已对 OpenAI 提起诉讼，指控其窃取了 481 项商业秘密。</p>
+                </div>
+            </div>
+        </section>
+
+        <section class="section">
+            <h2 class="section-title" data-lang="en">💡 Daily Insight</h2>
+            <h2 class="section-title" data-lang="zh" style="display: none;">💡 每日洞察</h2>
+            <div class="cards-grid">
+                <div class="insight-card">
+                    <div class="insight-content" data-lang="en">December 5th marks a pivotal moment in the 'Commoditization of Intelligence.' The day's narrative is dominated by the collapse of the 'Frontier Moat.' On one side, we see Alibaba's Qwen 4 delivering frontier-level long-context MoE capabilities at 1/6th the cost, and on the other, OpenAI facing a 20% revenue miss and funding hurdles. The era where simply having the 'smartest' model guaranteed a monopoly is ending. In its place, the industry is pivoting toward two poles: hyper-specialization (Google's MedGemma 2 targeting clinical SQL/FHIR) and hyper-autonomy (Cognition's $78B bet on 'AI Coworkers'). The overarching pattern is clear: intelligence is becoming a cheap commodity, and the real value is migrating to the agentic execution layer and specialized domain integration.</div>
+                    <div class="insight-content" data-lang="zh" style="display: none;">12 月 5 日标志着‘智能商品化’的一个关键时刻。当天的叙事主轴是‘前沿护城河’的崩塌。一方面，阿里巴巴的 Qwen 4 以前代六分之一的成本提供了前沿级别的长文本 MoE 能力；另一方面，OpenAI 面临 20% 的营收缺口和融资困难。仅仅拥有‘最聪明’模型就能保证垄断的时代正在结束。取而代之的是，行业正向两个极点转移：极致专业化（谷歌 MedGemma 2 瞄准临床 SQL/FHIR）和极致自主化（Cognition 对‘AI 同事’的 780 亿美元重注）。整体模式非常清晰：智能正在变成一种廉价商品，真正的价值正在向代理执行层和专项领域集成迁移。</div>
+                </div>
+            </div>
+        </section>
+
+        <footer>
+            <p data-lang="en">Generated automatically • Daily AI News Digest</p>
+            <p data-lang="zh" style="display: none;">自动生成 • 每日 AI 新闻摘要</p>
+        </footer>
+    </div>
+    
+    <script>
+        // Language switcher functionality
+        function switchLang(lang) {
+            // Update active button state
+            document.querySelectorAll('.lang-btn').forEach(btn => {
+                btn.classList.remove('active');
+                if (btn.getAttribute('data-lang') === lang) {
+                    btn.classList.add('active');
+                }
+            });
+            
+            // Show/hide content based on language (skip buttons)
+            document.querySelectorAll('[data-lang]').forEach(el => {
+                if (el.tagName === 'BUTTON') return; // Skip language buttons
+                if (el.getAttribute('data-lang') === lang) {
+                    // For section titles (H2), use flex display
+                    if (el.classList.contains('section-title')) {
+                        el.style.display = 'flex';
+                    } else {
+                        // For other elements, remove inline display to use CSS default
+                        el.style.display = '';
+                    }
+                } else {
+                    el.style.display = 'none';
+                }
+            });
+            
+            // Save preference to localStorage
+            localStorage.setItem('preferred-lang', lang);
+        }
+        
+        // Load saved preference on page load
+        document.addEventListener('DOMContentLoaded', function() {
+            const savedLang = localStorage.getItem('preferred-lang');
+            if (savedLang && savedLang !== 'en') {
+                switchLang(savedLang);
+            }
+        });
+    </script>
+
+    <!-- AI Assistant Widget -->
+    <link rel="stylesheet" href="../css/ai-assistant.css">
+    <script src="../js/ai-assistant-constants.js"></script>
+    <script src="../js/ai-assistant-storage.js"></script>
+    <script src="../js/ai-assistant-positioning.js"></script>
+    <script src="../js/ai-assistant-dom-utils.js"></script>
+    <script src="../js/ai-assistant-templates.js"></script>
+    <script src="../js/ai-assistant-config.js"></script>
+    <script src="../js/ai-assistant.js"></script>
+</body>
+</html>
